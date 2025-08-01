@@ -1,0 +1,18 @@
+.content__main {
+  margin: 0 auto;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 800px;
+}
+
+.btn__login {
+  background: linear-gradient(to bottom right, blue, rgb(146, 152, 250));
+}
+
+/* @media only screen and (max-width: 320px) {
+  .login__content-logo {
+    width: 100%;
+  }
+} */
